@@ -1,0 +1,31 @@
+# Curling Clash — Championship Ice
+
+A polished, offline-playable curling game in a single HTML file.
+You play red against the blue AI over 3 ends, 6 stones each per end,
+with real curling scoring (only the team closest to the button scores).
+
+## How to play
+
+Open `index.html` in a desktop browser — no build step, no network needed.
+
+- Drag back and release to throw (longer drag = more power)
+- Curl slider controls how much the stone bends
+- Hold SPACE (or the sweep button) while sliding to sweep:
+  the stone travels further and curls less
+- Arrow keys aim, Enter throws
+- Knock the opponent's stones out with takeouts; the AI will try the same
+
+## Files
+
+- `index.html` — self-contained offline build (open and play)
+- `main.ts` — full game source: physics, AI, canvas rendering, input, sound
+- `LICENSE` — MIT
+
+## Features
+
+- Ice friction, rotation curl (bends more as it slows), elastic stone collisions
+- Arena scene: crowd stands, ad boards, spotlights, glossy ice with tracks
+- 3D-looking granite stones with handles, highlights and reflections
+- Sweeping broom animation with ice spray, collision sparks and screen shake
+- Score popups, confetti celebration, synthesized sound effects
+- Large, clear scoreboard UI
