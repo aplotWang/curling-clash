@@ -6,7 +6,7 @@ with real curling scoring (only the team closest to the button scores).
 
 ## How to play
 
-Open `index.html` in a desktop browser — no build step, no network needed.
+Open `game/index.html` in a desktop browser — no build step, no network needed.
 
 - Drag back and release to throw (longer drag = more power)
 - Curl slider controls how much the stone bends
@@ -17,8 +17,11 @@ Open `index.html` in a desktop browser — no build step, no network needed.
 
 ## Files
 
-- `index.html` — self-contained offline build (open and play)
-- `main.ts` — full game source: physics, AI, canvas rendering, input, sound
+- `game/index.html` — self-contained offline build (open and play): physics, AI, canvas rendering, input, sound
+- `main.ts` — hands the game in: copies `game/` and `screenshots/` to `/output` and writes `dossier.json`
+- `vendor/makefun-game.ts` — make.fun kit library, unchanged
+- `screenshots/` — screenshots of the game
+- `serve.ts` — local static server (`node serve.ts`)
 - `LICENSE` — MIT
 
 ## Features
